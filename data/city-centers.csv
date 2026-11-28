@@ -1,0 +1,51 @@
+city,country,region,center_point,lat,lon,places_15min_walk,parking_share_pct,park_share_pct,street_order_score,land_within_150m_of_freeway_pct,rank_walk_1_most_places,rank_parking_1_least,rank_parks_1_most,rank_grid_1_most_regular,rank_freeway_1_least
+Paris,France,Europe,Châtelet,48.8606,2.347,5596,0.2,3.7,0.318,0.0,1,3,31,25,17
+Madrid,Spain,Europe,Puerta del Sol,40.4169,-3.7035,4870,0.3,3.5,0.066,0.0,2,4,32,43,13
+Barcelona,Spain,Europe,Plaça de Catalunya,41.387,2.17,3693,0.1,0.8,0.351,0.0,3,1,49,23,4
+Athens,Greece,Europe,Syntagma Square,37.9755,23.7348,3520,0.5,8.5,0.236,0.0,4,8,13,29,2
+Seoul,South Korea,Asia,City Hall,37.5663,126.9779,3519,3.4,6.4,0.180,0.0,5,33,21,34,21
+London,UK,Europe,Trafalgar Square,51.508,-0.1281,3292,1.0,10.0,0.186,0.0,6,18,8,32,12
+Amsterdam,Netherlands,Europe,Dam Square,52.3731,4.8926,2871,0.1,0.1,0.077,0.0,7,2,50,42,1
+Brussels,Belgium,Europe,Grand-Place,50.8467,4.3525,2858,0.9,6.6,0.146,0.0,8,15,20,37,7
+Osaka,Japan,Asia,Umeda,34.7025,135.4959,2678,3.3,2.4,0.276,17.6,9,32,39,28,39
+Munich,Germany,Europe,Marienplatz,48.1374,11.5755,2520,0.4,6.2,0.176,0.0,10,7,22,36,16
+Vienna,Austria,Europe,Stephansplatz,48.2085,16.3731,2480,1.1,9.6,0.043,0.0,11,20,10,47,26
+Milan,Italy,Europe,Piazza del Duomo,45.4642,9.19,2456,0.4,2.5,0.042,0.0,12,6,38,48,15
+Warsaw,Poland,Europe,Centrum,52.2297,21.0122,2377,3.2,2.9,0.482,0.0,13,31,36,19,27
+Prague,Czechia,Europe,Old Town Square,50.0875,14.4213,2376,0.3,12.7,0.130,0.0,14,5,6,39,19
+Lisbon,Portugal,Europe,Rossio,38.7139,-9.1394,2273,0.9,3.3,0.056,0.0,15,17,33,44,11
+New York,USA,North America,Times Square,40.758,-73.9855,2223,0.6,1.4,0.976,6.1,16,10,47,1,33
+Melbourne,Australia,Oceania,Flinders Street,-37.817,144.967,2035,1.9,13.3,0.489,2.4,17,27,5,18,29
+Copenhagen,Denmark,Europe,City Hall Square,55.6759,12.569,1903,1.8,3.9,0.121,0.0,18,26,28,40,9
+San Francisco,USA,North America,Union Square,37.788,-122.4075,1756,2.7,2.0,0.768,2.1,19,30,42,11,28
+Buenos Aires,Argentina,South America,Obelisco,-34.6037,-58.3816,1725,0.8,5.5,0.742,0.0,20,12,24,12,8
+Toronto,Canada,North America,Yonge-Dundas Square,43.6561,-79.3802,1697,3.6,6.1,0.924,0.0,21,35,23,4,24
+Rome,Italy,Europe,Piazza Venezia,41.896,12.4823,1683,0.9,3.3,0.035,0.0,22,16,34,49,20
+Stockholm,Sweden,Europe,Sergels torg,59.3326,18.0649,1681,0.6,8.6,0.188,0.0,23,9,12,31,22
+Sydney,Australia,Oceania,Town Hall,-33.8731,151.2061,1659,0.8,11.2,0.231,28.0,24,13,7,30,43
+Singapore,Singapore,Asia,Raffles Place,1.284,103.8514,1612,0.8,8.1,0.361,5.5,25,11,15,22,32
+Vancouver,Canada,North America,the Vancouver Art Gallery,49.2827,-123.1207,1607,3.6,4.0,0.505,0.0,26,36,27,16,25
+Istanbul (Kadıköy),Turkey,Europe,Kadıköy ferry pier,40.99275,29.02297,1481,2.5,1.6,0.043,0.0,27,29,45,46,10
+Tokyo,Japan,Asia,Tokyo Station,35.6812,139.7671,1272,0.9,14.8,0.178,29.2,28,14,3,35,45
+Seattle,USA,North America,Westlake Center,47.6114,-122.3374,1114,4.5,3.9,0.605,21.5,29,37,29,15,41
+Berlin,Germany,Europe,Alexanderplatz,52.5219,13.4132,985,1.6,7.2,0.093,0.0,30,24,18,41,5
+Hong Kong,China,Asia,Central,22.2819,114.158,955,1.3,7.9,0.145,4.3,31,22,16,38,31
+Chicago,USA,North America,State and Madison,41.882,-87.6278,921,5.3,20.6,0.898,4.3,32,38,1,5,30
+Boston,USA,North America,Downtown Crossing,42.3555,-71.0605,879,3.5,13.4,0.053,32.6,33,34,4,45,47
+Mexico City,Mexico,North America,Zócalo,19.4326,-99.1332,841,2.4,1.6,0.839,0.0,34,28,44,7,14
+São Paulo,Brazil,South America,Praça da Sé,-23.5505,-46.6333,833,1.6,9.0,0.032,0.0,35,23,11,50,23
+Philadelphia,USA,North America,City Hall,39.9524,-75.1636,787,7.9,4.6,0.962,15.5,36,41,25,2,36
+Denver,USA,North America,16th Street Mall,39.748,-104.995,636,10.7,1.5,0.457,6.4,37,43,46,20,34
+"Washington, DC",USA,North America,Metro Center,38.8983,-77.0281,618,1.2,20.3,0.813,8.2,38,21,2,9,35
+Los Angeles,USA,North America,Pershing Square,34.0485,-118.2529,576,12.2,2.3,0.642,17.2,39,44,41,13,38
+Bangkok,Thailand,Asia,Siam,13.7457,100.5343,538,1.7,2.7,0.823,0.0,40,25,37,8,3
+Miami,USA,North America,Flagler Street and Miami Avenue,25.7743,-80.1937,285,9.5,7.3,0.791,28.9,41,42,17,10,44
+Cairo,Egypt,Africa,Tahrir Square,30.0444,31.2357,265,1.0,3.1,0.183,16.1,42,19,35,33,37
+Detroit,USA,North America,Campus Martius,42.3314,-83.0466,263,18.9,4.2,0.612,37.2,43,50,26,14,49
+Kansas City,USA,North America,12th and Oak streets,39.0997,-94.5786,243,18.2,1.6,0.845,49.8,44,49,43,6,50
+Atlanta,USA,North America,Five Points,33.7537,-84.3916,221,12.9,6.6,0.430,18.0,45,45,19,21,40
+Phoenix,USA,North America,CityScape,33.4484,-112.074,186,13.8,2.4,0.959,0.0,46,46,40,3,18
+Dallas,USA,North America,Main Street Garden,32.7811,-96.799,168,15.9,8.2,0.291,33.6,47,48,14,26,48
+Dubai,UAE,Asia,Downtown Dubai,25.1972,55.2744,154,5.7,0.9,0.286,22.3,48,39,48,27,42
+Houston,USA,North America,Main Street Square,29.7604,-95.3632,134,15.2,9.6,0.492,30.6,49,47,9,17,46
+Brasília,Brazil,South America,Monumental Axis,-15.7939,-47.8828,126,7.8,3.8,0.321,0.0,50,40,30,24,6
