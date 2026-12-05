@@ -1,0 +1,14 @@
+# City Yardstick
+> Independent measurements of 50 city centers on OpenStreetMap data: walkability (everyday places within a 15-minute walk), parking share of land, public parks, street-grid order and freeway land, each within 1 km of a central point.
+
+## Main pages
+- [Rankings](https://cityyardstick.com/rankings/): all 50 centers ranked on five measures
+- [Cities](https://cityyardstick.com/cities/): one report card per city center
+- [Compare](https://cityyardstick.com/compare/): city vs city comparisons
+- [Blog](https://cityyardstick.com/blog/): findings explained, one question per post
+- [Methodology](https://cityyardstick.com/methodology/): how every number is measured
+- [Data (CSV)](https://cityyardstick.com/data/city-centers.csv): the full table
+
+## Facts
+- Data: OpenStreetMap contributors (ODbL), downloaded November 2026.
+- Videos: https://www.youtube.com/@CityYardstick
